@@ -14,7 +14,7 @@ public class ConsultaPokemon {
         String pokemonNome = scanner.nextLine().toLowerCase();
         scanner.close();
 
-        String url = "https://pokeapi.co/api/v2/pokemon/";
+        String url = "https://pokeapi.co/api/v2/pokemon/" + pokemonNome + "/";
 
         HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder()
